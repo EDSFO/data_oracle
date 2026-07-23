@@ -1,0 +1,13 @@
+.data_oracle/
+.playwright-cli/
+__pycache__/
+*.pyc
+output/
+
+# Prototipos/exportacoes visuais baixados
+ai-social-automation.aura.build/
+white-medical/
+
+# Bases brutas locais (nao necessarias para executar a aplicacao)
+archive/
+br_cgu_emendas_parlamentares_microdados.csv

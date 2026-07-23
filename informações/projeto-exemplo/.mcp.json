@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "jupyter": {
+      "command": "uvx",
+      "args": ["jupyter-mcp-server@latest"],
+      "env": {
+        "ALLOW_IMG_OUTPUT": "true"
+      }
+    }
+  }
+}
